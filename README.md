@@ -11,3 +11,6 @@ Este projeto foi criado para organizar meus primeiros passos com Git e GitHub.
 ## Autor
 
 Feito por Ryan Da Silva Alves!
+## Status do Projeto
+
+Em constante evolução e aprendizado!
